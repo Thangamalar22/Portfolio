@@ -1,4 +1,4 @@
-# Thangamalar R — Portfolio (`ThangaOS`)
+# Thangamalar R — Portfolio (`ThangamalarOS`)
 
 An interactive, single-file desktop OS–inspired portfolio for **Thangamalar R**, built with HTML, CSS, and vanilla JavaScript.
 
